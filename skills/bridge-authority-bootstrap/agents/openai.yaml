@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bridge Authority Bootstrap"
+  short_description: "Create and validate seven local bridge authority files"
+  default_prompt: "Set up the seven local authority files for this Codex Debug Bridge installation without exposing private content."

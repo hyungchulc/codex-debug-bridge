@@ -1,0 +1,25 @@
+{
+  "schema": "codex-debug-bridge-helpers-v1",
+  "helpers": [
+    {
+      "id": "calendar",
+      "transport": "command",
+      "command": "/absolute/path/to/calendar-helper",
+      "args": [],
+      "required": false,
+      "timeoutMs": 2500,
+      "maxBytes": 65536,
+      "inputFields": ["query"]
+    },
+    {
+      "id": "location",
+      "transport": "command",
+      "command": "/absolute/path/to/location-helper",
+      "args": [],
+      "required": false,
+      "timeoutMs": 2500,
+      "maxBytes": 65536,
+      "inputFields": []
+    }
+  ]
+}

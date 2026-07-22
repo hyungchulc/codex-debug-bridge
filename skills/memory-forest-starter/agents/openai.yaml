@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memory Forest Starter"
+  short_description: "Initialize a provenance-aware local memory forest"
+  default_prompt: "Design a local Memory Forest and a safe bridge helper boundary for this installation."

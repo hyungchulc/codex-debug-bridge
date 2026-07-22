@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.log
+node_modules/
+.DS_Store
+logs/
+state/
+attachments/
+.bridge-data/
+.bridge-authority/
+.memory-forest/
+helpers.local.json
+authority-answers.local.json
