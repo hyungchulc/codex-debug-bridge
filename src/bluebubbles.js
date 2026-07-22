@@ -125,7 +125,6 @@ export class BlueBubblesClient {
     const timeout = controller
       ? setTimeout(() => controller.abort(), Math.max(1, Number(timeoutMs)))
       : null;
-    timeout?.unref?.();
     let response;
     try {
       response = await fetch(this.authUrl(this.sendTextPath), {

@@ -154,7 +154,6 @@ function runCommandHelper(helper, input, {
       child.kill("SIGKILL");
       finish(reject, new Error(`helper_timeout:${helper.id}`));
     }, timeoutMs);
-    timer.unref?.();
     child.stdout.on("data", (chunk) => {
       stdout = Buffer.concat([stdout, chunk]);
       if (stdout.length > maxBytes) {

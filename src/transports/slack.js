@@ -219,7 +219,6 @@ export class SlackTransport {
       let data;
       const controller = new AbortController();
       const timeout = setTimeout(() => controller.abort(), this.requestTimeoutMs);
-      timeout.unref?.();
       try {
         response = await this.fetchImpl(SLACK_POST_MESSAGE_URL, {
           method: "POST",
