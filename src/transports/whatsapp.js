@@ -357,7 +357,6 @@ export class WhatsAppCloudApiClient {
       timedOut = true;
       controller.abort();
     }, this.#requestTimeoutMs);
-    timer.unref?.();
 
     let response;
     let responseBody;
