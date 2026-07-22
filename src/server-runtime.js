@@ -2776,7 +2776,6 @@ async function buildPreflightRichLinkDecisionWithTimeout(text) {
         timer = setTimeout(() => {
           resolve(null);
         }, nativeLinkPreviewPreflightTimeoutMs);
-        timer.unref?.();
       }),
     ]);
     if (decision?.route === "native") return decision;
@@ -3103,7 +3102,6 @@ function withTimeout(promise, timeoutMs, message) {
   let timer;
   const timeout = new Promise((_, reject) => {
     timer = setTimeout(() => reject(new Error(message)), timeoutMs);
-    timer.unref?.();
   });
   return Promise.race([promise, timeout]).finally(() => clearTimeout(timer));
 }
@@ -3205,7 +3203,6 @@ async function getFaceTimeLinkPageState(debugUrl) {
 async function fetchJsonWithTimeout(url, timeoutMs) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
-  timer.unref?.();
   try {
     const response = await fetch(url, { signal: controller.signal });
     return await response.json();
