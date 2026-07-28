@@ -4,7 +4,7 @@
   "private": false,
   "type": "module",
   "description": "Personal single-owner bridge from BlueBubbles, Telegram, Slack, WhatsApp, or Teams into one live Codex App task with private authority and Memory Forest context",
-  "license": "MIT",
+  "license": "GPL-3.0-only",
   "repository": {
     "type": "git",
     "url": "https://github.com/hyungchulc/codex-debug-bridge.git"

@@ -65,4 +65,5 @@ Official warning and installation guide:
 
 https://docs.bluebubbles.app/private-api/installation
 
-The paired forks retain upstream Apache-2.0 licensing. Codex Debug Bridge is separate MIT-licensed integration code.
+The paired forks retain upstream Apache-2.0 licensing. Codex Debug Bridge is
+separate GPLv3-licensed integration code.

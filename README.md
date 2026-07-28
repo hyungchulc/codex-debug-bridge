@@ -506,4 +506,4 @@ This repository intentionally stops at a personal bridge. A company product need
 
 ## License
 
-MIT
+GNU General Public License v3.0. See [LICENSE](LICENSE).
